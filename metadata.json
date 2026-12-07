@@ -48,7 +48,7 @@
     ],
     "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos5guo_v2.sif",
     "Model Size": 1.0,
-    "Environment Size": 501.0,
+    "Environment Size": 504.0,
     "Image Size": 546.58,
     "Computational Performance 1": 30.26,
     "Computational Performance 2": 17.45,
